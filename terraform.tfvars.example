@@ -1,0 +1,47 @@
+# ============================================================================
+# Confluent Cloud
+# ============================================================================
+confluent_cloud_api_key    = "YOUR_CONFLUENT_CLOUD_API_KEY"
+confluent_cloud_api_secret = "YOUR_CONFLUENT_CLOUD_API_SECRET"
+
+confluent_environment_name = "nosmt-dbz-tableflow"
+kafka_cluster_display_name = "nosmt-dbz-tableflow"
+kafka_cluster_availability = "MULTI_ZONE"
+kafka_cluster_cloud        = "AZURE"
+kafka_cluster_region       = "eastus2"
+
+# ============================================================================
+# Azure
+# ============================================================================
+customer_azure_tenant_id          = "YOUR_AZURE_TENANT_ID"
+azure_subscription_id             = "YOUR_AZURE_SUBSCRIPTION_ID"
+azure_resource_group_name         = "nosmt-confluent-rg"
+provider_integration_display_name = "nosmt-azure-integration"
+# Globally unique and not recently used. Prefer nosmttf + `openssl rand -hex 4`.
+storage_account_name_confluent    = "nosmttfxxxxxxxx"
+storage_container_name_confluent  = "nosmt-debezium-data"
+
+# ============================================================================
+# CDC — cdc_topic_name must equal <debezium_topic_prefix>_<db>_<table>
+# ============================================================================
+cdc_topic_name            = "nosmt_mydb_team"
+schema_history_topic_name = "nosmt-schema-changes.mydb"
+connect_group_id          = "nosmt-dbz-connect-cluster"
+debezium_topic_prefix     = "nosmt"
+
+# ============================================================================
+# Snowflake
+# ============================================================================
+snowflake_account      = "YOUR_ACCOUNT_LOCATOR.region.azure"
+snowflake_user         = "YOUR_SNOWFLAKE_USER"
+snowflake_password     = "YOUR_SNOWFLAKE_PASSWORD"
+snowflake_role         = "ACCOUNTADMIN"
+snowflake_working_role = "SYSADMIN"
+
+# Set false, apply, open snowflake_azure_consent_url, then set true and apply again.
+snowflake_azure_consent_completed = false
+
+snowflake_database_name            = "NOSMT_TABLEFLOW_DB"
+snowflake_schema_name              = "CONFLUENT"
+snowflake_external_volume_name     = "NOSMT_TABLEFLOW_EXTERNAL_VOLUME"
+snowflake_catalog_integration_name = "NOSMT_TABLEFLOW_CATALOG_INTEGRATION"

@@ -1,0 +1,13 @@
+{
+  "type": "record",
+  "name": "Value",
+  "namespace": "tableflow",
+  "doc": "Generic value schema so Tableflow can enable before CDC. The connector FORWARD-adds optional source fields.",
+  "fields": [
+    {
+      "name": "tf_bootstrap",
+      "type": ["null", "string"],
+      "default": null
+    }
+  ]
+}

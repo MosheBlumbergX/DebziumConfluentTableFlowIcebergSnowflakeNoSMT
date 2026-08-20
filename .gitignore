@@ -1,0 +1,40 @@
+###################################
+# Terraform
+###################################
+**/.terraform/*
+crash.log
+crash.*.log
+*.tfstate
+*.tfstate.*
+.terraform.tfstate.lock.info
+*.tfvars
+*.tfvars.json
+!terraform.tfvars.example
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+!example_override.tf
+*tfplan*
+.terraformrc
+terraform.rc
+
+###################################
+# Secrets / generated runtime files
+###################################
+acceessfile
+connect/.env
+connect/connector.json
+
+###################################
+# OS / editor
+###################################
+.DS_Store
+**/.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.log
+Untitled

@@ -1,0 +1,10 @@
+[mysqld]
+skip-name-resolve
+user=mysql
+symbolic-links=0
+
+server-id         = 223344
+log_bin           = mysql-bin
+binlog_expire_logs_seconds = 86400
+binlog_format     = row
+binlog_row_image  = FULL
